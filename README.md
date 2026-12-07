@@ -2,20 +2,22 @@
 
 Công cụ dọn dẹp và phân tích ổ C dành cho Windows, viết bằng **Go** và đóng gói thành **1 tệp `.exe` độc lập**.  
 Phát triển dựa trên ý tưởng từ [vxnqr-smart-cleaner-pro](https://github.com/0xdatprofile/vxnqr-smart-cleaner-pro) của **Nguyen Ngoc Dat (0xDat)**, được thiết kế lại toàn diện theo triết lý: **Minh bạch trước khi chạy — Cách ly trước khi xóa — Hoàn tác được**.
-<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/1d17db48-959b-475c-940c-ce052f8f87be" />
 
----
 <p align="center">
-  <a href="https://github.com/kysumeo/Ketxu-ClearCDrive/releases/latest/download/KetxuTools-DonDepOC.exe">
-    <img src="https://img.shields.io/badge/Tải_bản_mới_nhất_(.exe)-0f6cbd?style=for-the-badge&logo=windows&logoColor=white" alt="Tải bản mới nhất">
+  <a href="https://github.com/kysumeo/Ketxu-ClearCDrive/releases/latest/download/KetxuTools-DonDepOC.zip">
+    <img src="https://img.shields.io/badge/Tải_bản_mới_nhất_(.zip)-0f6cbd?style=for-the-badge&logo=windows&logoColor=white" alt="Tải bản mới nhất">
   </a>
   <a href="https://github.com/kysumeo/Ketxu-ClearCDrive/releases/latest">
-    <img src="https://img.shields.io/github/v/release/USERNAME/REPO_NAME?style=for-the-badge&label=Version&color=107c10" alt="Latest Release">
+    <img src="https://img.shields.io/github/v/release/kysumeo/Ketxu-ClearCDrive?style=for-the-badge&label=Version&color=107c10" alt="Latest Release">
   </a>
   <a href="https://github.com/kysumeo/Ketxu-ClearCDrive/releases">
-    <img src="https://img.shields.io/github/downloads/USERNAME/REPO_NAME/total?style=for-the-badge&label=Lượt_tải&color=5e5e5e" alt="Downloads">
+    <img src="https://img.shields.io/github/downloads/kysumeo/Ketxu-ClearCDrive/total?style=for-the-badge&label=Lượt_tải&color=5e5e5e" alt="Downloads">
   </a>
 </p>
+
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/1d17db48-959b-475c-940c-ce052f8f87be" />
+
+
 
 ## 1. Các rủi ro từ bản `.bat` gốc đã được khắc phục
 
